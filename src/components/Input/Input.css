@@ -1,0 +1,38 @@
+.input-wrapper {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+.input-field {
+  padding: 8px 32px 8px 8px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  width: 200px;
+  font-size: 14px;
+}
+
+.input-btn {
+  position: absolute;
+  right: 8px;
+  background: transparent;
+  top: 8px;
+  border: none;
+  cursor: pointer;
+  color: #555;
+}
+
+.eye-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.clear-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.clear-btn:hover {
+  color: red;
+}
